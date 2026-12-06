@@ -1,0 +1,216 @@
+code_test,table,id_ref,description
+T1,TRANSACTIONS,50001,Doublon de la transaction 3748
+T1,TRANSACTIONS,50002,Doublon de la transaction 6972
+T1,TRANSACTIONS,50003,Doublon de la transaction 47975
+T1,TRANSACTIONS,50004,Doublon de la transaction 4140
+T1,TRANSACTIONS,50005,Doublon de la transaction 989
+T1,TRANSACTIONS,50006,Doublon de la transaction 20047
+T1,TRANSACTIONS,50007,Doublon de la transaction 42948
+T1,TRANSACTIONS,50008,Doublon de la transaction 13787
+T1,TRANSACTIONS,50009,Doublon de la transaction 20678
+T1,TRANSACTIONS,50010,Doublon de la transaction 3795
+T1,TRANSACTIONS,50011,Doublon de la transaction 39545
+T1,TRANSACTIONS,50012,Doublon de la transaction 42936
+T1,TRANSACTIONS,50013,Doublon de la transaction 1381
+T1,TRANSACTIONS,50014,Doublon de la transaction 31096
+T1,TRANSACTIONS,50015,Doublon de la transaction 35216
+T1,TRANSACTIONS,50016,Doublon de la transaction 18493
+T1,TRANSACTIONS,50017,Doublon de la transaction 19060
+T1,TRANSACTIONS,50018,Doublon de la transaction 32692
+T1,TRANSACTIONS,50019,Doublon de la transaction 8311
+T1,TRANSACTIONS,50020,Doublon de la transaction 34609
+T1,TRANSACTIONS,50021,Doublon de la transaction 14067
+T1,TRANSACTIONS,50022,Doublon de la transaction 45487
+T1,TRANSACTIONS,50023,Doublon de la transaction 27571
+T1,TRANSACTIONS,50024,Doublon de la transaction 33541
+T1,TRANSACTIONS,50025,Doublon de la transaction 42628
+T1,TRANSACTIONS,50026,Doublon de la transaction 42839
+T1,TRANSACTIONS,50027,Doublon de la transaction 42217
+T1,TRANSACTIONS,50028,Doublon de la transaction 317
+T1,TRANSACTIONS,50029,Doublon de la transaction 334
+T1,TRANSACTIONS,50030,Doublon de la transaction 23011
+T1,TRANSACTIONS,50031,Doublon de la transaction 17048
+T1,TRANSACTIONS,50032,Doublon de la transaction 23350
+T1,TRANSACTIONS,50033,Doublon de la transaction 19229
+T1,TRANSACTIONS,50034,Doublon de la transaction 5502
+T1,TRANSACTIONS,50035,Doublon de la transaction 28727
+T1,TRANSACTIONS,50036,Doublon de la transaction 39438
+T1,TRANSACTIONS,50037,Doublon de la transaction 19564
+T1,TRANSACTIONS,50038,Doublon de la transaction 44659
+T1,TRANSACTIONS,50039,Doublon de la transaction 29712
+T1,TRANSACTIONS,50040,Doublon de la transaction 11523
+T2,TRANSACTIONS,36456,Transaction passée le soir
+T2,TRANSACTIONS,38236,Transaction passée le week-end
+T2,TRANSACTIONS,7728,Transaction passée le soir
+T2,TRANSACTIONS,15072,Transaction passée le soir
+T2,TRANSACTIONS,22862,Transaction passée le week-end
+T2,TRANSACTIONS,23269,Transaction passée le week-end
+T2,TRANSACTIONS,32256,Transaction passée le soir
+T2,TRANSACTIONS,9234,Transaction passée le soir
+T2,TRANSACTIONS,36918,Transaction passée le week-end
+T2,TRANSACTIONS,15462,Transaction passée le week-end
+T2,TRANSACTIONS,25752,Transaction passée le soir
+T2,TRANSACTIONS,28219,Transaction passée le week-end
+T2,TRANSACTIONS,29238,Transaction passée le soir
+T2,TRANSACTIONS,49586,Transaction passée le soir
+T2,TRANSACTIONS,2536,Transaction passée le soir
+T2,TRANSACTIONS,36102,Transaction passée le week-end
+T2,TRANSACTIONS,48899,Transaction passée le soir
+T2,TRANSACTIONS,41850,Transaction passée le soir
+T2,TRANSACTIONS,5291,Transaction passée le soir
+T2,TRANSACTIONS,40503,Transaction passée le soir
+T2,TRANSACTIONS,36283,Transaction passée le week-end
+T2,TRANSACTIONS,35668,Transaction passée le soir
+T2,TRANSACTIONS,19702,Transaction passée le week-end
+T2,TRANSACTIONS,35589,Transaction passée le week-end
+T2,TRANSACTIONS,47452,Transaction passée le soir
+T2,TRANSACTIONS,26476,Transaction passée le week-end
+T2,TRANSACTIONS,21575,Transaction passée le soir
+T2,TRANSACTIONS,31705,Transaction passée le soir
+T2,TRANSACTIONS,149,Transaction passée le soir
+T2,TRANSACTIONS,36181,Transaction passée le week-end
+T2,TRANSACTIONS,5957,Transaction passée le week-end
+T2,TRANSACTIONS,19573,Transaction passée le soir
+T2,TRANSACTIONS,16677,Transaction passée le week-end
+T2,TRANSACTIONS,9634,Transaction passée le soir
+T2,TRANSACTIONS,41080,Transaction passée le soir
+T2,TRANSACTIONS,16290,Transaction passée le soir
+T2,TRANSACTIONS,37289,Transaction passée le week-end
+T2,TRANSACTIONS,17525,Transaction passée le week-end
+T2,TRANSACTIONS,18462,Transaction passée le soir
+T2,TRANSACTIONS,12982,Transaction passée le week-end
+T2,TRANSACTIONS,45772,Transaction passée le soir
+T2,TRANSACTIONS,36886,Transaction passée le week-end
+T2,TRANSACTIONS,41580,Transaction passée le week-end
+T2,TRANSACTIONS,39418,Transaction passée le week-end
+T2,TRANSACTIONS,20679,Transaction passée le soir
+T2,TRANSACTIONS,22124,Transaction passée le week-end
+T2,TRANSACTIONS,38528,Transaction passée le week-end
+T2,TRANSACTIONS,11532,Transaction passée le week-end
+T2,TRANSACTIONS,36824,Transaction passée le soir
+T2,TRANSACTIONS,27028,Transaction passée le soir
+T2,TRANSACTIONS,1615,Transaction passée le week-end
+T2,TRANSACTIONS,37352,Transaction passée le week-end
+T2,TRANSACTIONS,46353,Transaction passée le week-end
+T2,TRANSACTIONS,19803,Transaction passée le soir
+T2,TRANSACTIONS,31357,Transaction passée le week-end
+T2,TRANSACTIONS,35724,Transaction passée le soir
+T2,TRANSACTIONS,40930,Transaction passée le soir
+T2,TRANSACTIONS,25511,Transaction passée le soir
+T2,TRANSACTIONS,40099,Transaction passée le soir
+T2,TRANSACTIONS,43262,Transaction passée le soir
+T3,TRANSACTIONS,41221,Créée et validée par l'utilisateur 22
+T3,TRANSACTIONS,36280,Créée et validée par l'utilisateur 17
+T3,TRANSACTIONS,18096,Créée et validée par l'utilisateur 13
+T3,TRANSACTIONS,30236,Créée et validée par l'utilisateur 10
+T3,TRANSACTIONS,30697,Créée et validée par l'utilisateur 28
+T3,TRANSACTIONS,27505,Créée et validée par l'utilisateur 6
+T3,TRANSACTIONS,30343,Créée et validée par l'utilisateur 33
+T3,TRANSACTIONS,4755,Créée et validée par l'utilisateur 14
+T3,TRANSACTIONS,17690,Créée et validée par l'utilisateur 20
+T3,TRANSACTIONS,35343,Créée et validée par l'utilisateur 25
+T3,TRANSACTIONS,23781,Créée et validée par l'utilisateur 20
+T3,TRANSACTIONS,45560,Créée et validée par l'utilisateur 34
+T3,TRANSACTIONS,25688,Créée et validée par l'utilisateur 17
+T3,TRANSACTIONS,27649,Créée et validée par l'utilisateur 22
+T3,TRANSACTIONS,38982,Créée et validée par l'utilisateur 11
+T3,TRANSACTIONS,42463,Créée et validée par l'utilisateur 34
+T3,TRANSACTIONS,8171,Créée et validée par l'utilisateur 21
+T3,TRANSACTIONS,11603,Créée et validée par l'utilisateur 32
+T3,TRANSACTIONS,34129,Créée et validée par l'utilisateur 11
+T3,TRANSACTIONS,226,Créée et validée par l'utilisateur 7
+T3,TRANSACTIONS,22022,Créée et validée par l'utilisateur 7
+T3,TRANSACTIONS,39624,Créée et validée par l'utilisateur 26
+T3,TRANSACTIONS,33236,Créée et validée par l'utilisateur 11
+T3,TRANSACTIONS,27856,Créée et validée par l'utilisateur 19
+T3,TRANSACTIONS,9125,Créée et validée par l'utilisateur 28
+T5,TRANSACTIONS,3425,Montant atypique de 545361.46 MAD
+T5,TRANSACTIONS,45945,Montant atypique de 379165.11 MAD
+T5,TRANSACTIONS,2186,Montant atypique de 537455.3 MAD
+T5,TRANSACTIONS,45545,Montant atypique de 504664.41 MAD
+T5,TRANSACTIONS,42332,Montant atypique de 535417.65 MAD
+T5,TRANSACTIONS,48794,Montant atypique de 482901.87 MAD
+T5,TRANSACTIONS,19849,Montant atypique de 549052.21 MAD
+T5,TRANSACTIONS,15520,Montant atypique de 456186.69 MAD
+T5,TRANSACTIONS,24652,Montant atypique de 411002.85 MAD
+T5,TRANSACTIONS,8197,Montant atypique de 333751.34 MAD
+T5,TRANSACTIONS,10069,Montant atypique de 372832.08 MAD
+T5,TRANSACTIONS,33696,Montant atypique de 582116.76 MAD
+T5,TRANSACTIONS,21369,Montant atypique de 541063.16 MAD
+T5,TRANSACTIONS,46144,Montant atypique de 456681.19 MAD
+T5,TRANSACTIONS,5262,Montant atypique de 355858.58 MAD
+T5,TRANSACTIONS,12901,Montant atypique de 595031.07 MAD
+T5,TRANSACTIONS,1144,Montant atypique de 562605.18 MAD
+T5,TRANSACTIONS,996,Montant atypique de 522701.9 MAD
+T5,TRANSACTIONS,35584,Montant atypique de 413692.98 MAD
+T5,TRANSACTIONS,36007,Montant atypique de 375244.59 MAD
+T5,TRANSACTIONS,11403,Montant atypique de 581669.13 MAD
+T5,TRANSACTIONS,39258,Montant atypique de 537562.4 MAD
+T5,TRANSACTIONS,40184,Montant atypique de 591285.18 MAD
+T5,TRANSACTIONS,40560,Montant atypique de 305225.07 MAD
+T5,TRANSACTIONS,6632,Montant atypique de 338041.91 MAD
+T5,TRANSACTIONS,27428,Montant atypique de 332895.65 MAD
+T5,TRANSACTIONS,30467,Montant atypique de 580021.22 MAD
+T5,TRANSACTIONS,16676,Montant atypique de 419487.52 MAD
+T5,TRANSACTIONS,34586,Montant atypique de 571952.34 MAD
+T5,TRANSACTIONS,24436,Montant atypique de 349913.63 MAD
+T6,TRANSACTIONS,21286,Montant de 49473.97 MAD juste sous le seuil
+T6,TRANSACTIONS,49729,Montant de 49551.78 MAD juste sous le seuil
+T6,TRANSACTIONS,456,Montant de 49659.76 MAD juste sous le seuil
+T6,TRANSACTIONS,23587,Montant de 49873.02 MAD juste sous le seuil
+T6,TRANSACTIONS,7920,Montant de 49263.01 MAD juste sous le seuil
+T6,TRANSACTIONS,28741,Montant de 49731.73 MAD juste sous le seuil
+T6,TRANSACTIONS,17151,Montant de 49573.51 MAD juste sous le seuil
+T6,TRANSACTIONS,17115,Montant de 49886.88 MAD juste sous le seuil
+T6,TRANSACTIONS,45053,Montant de 49541.54 MAD juste sous le seuil
+T6,TRANSACTIONS,43541,Montant de 49131.47 MAD juste sous le seuil
+T6,TRANSACTIONS,32228,Montant de 49666.12 MAD juste sous le seuil
+T6,TRANSACTIONS,25044,Montant de 49616.21 MAD juste sous le seuil
+T6,TRANSACTIONS,46322,Montant de 49694.62 MAD juste sous le seuil
+T6,TRANSACTIONS,20160,Montant de 49507.32 MAD juste sous le seuil
+T6,TRANSACTIONS,25107,Montant de 49106.14 MAD juste sous le seuil
+T6,TRANSACTIONS,27507,Montant de 49308.46 MAD juste sous le seuil
+T6,TRANSACTIONS,26744,Montant de 49679.44 MAD juste sous le seuil
+T6,TRANSACTIONS,49225,Montant de 49754.16 MAD juste sous le seuil
+T6,TRANSACTIONS,25934,Montant de 49588.47 MAD juste sous le seuil
+T6,TRANSACTIONS,31730,Montant de 49600.08 MAD juste sous le seuil
+T6,TRANSACTIONS,20190,Montant de 49055.57 MAD juste sous le seuil
+T6,TRANSACTIONS,5035,Montant de 49189.6 MAD juste sous le seuil
+T6,TRANSACTIONS,26343,Montant de 49049.31 MAD juste sous le seuil
+T6,TRANSACTIONS,46088,Montant de 49619.43 MAD juste sous le seuil
+T6,TRANSACTIONS,5867,Montant de 49497.04 MAD juste sous le seuil
+T6,TRANSACTIONS,40109,Montant de 49037.6 MAD juste sous le seuil
+T6,TRANSACTIONS,48336,Montant de 49622.57 MAD juste sous le seuil
+T6,TRANSACTIONS,1909,Montant de 49100.4 MAD juste sous le seuil
+T6,TRANSACTIONS,25474,Montant de 49108.82 MAD juste sous le seuil
+T6,TRANSACTIONS,24323,Montant de 49990.34 MAD juste sous le seuil
+T6,TRANSACTIONS,35790,Montant de 49488.4 MAD juste sous le seuil
+T6,TRANSACTIONS,36397,Montant de 49916.36 MAD juste sous le seuil
+T6,TRANSACTIONS,22719,Montant de 49263.51 MAD juste sous le seuil
+T6,TRANSACTIONS,49932,Montant de 49489.89 MAD juste sous le seuil
+T6,TRANSACTIONS,20300,Montant de 49321.01 MAD juste sous le seuil
+T4,TRANSACTIONS,50041,"Saisie par l'utilisateur 16, parti le 2026-05-14"
+T4,TRANSACTIONS,50042,"Saisie par l'utilisateur 16, parti le 2026-05-14"
+T4,TRANSACTIONS,50043,"Saisie par l'utilisateur 2, parti le 2026-04-12"
+T4,TRANSACTIONS,50044,"Saisie par l'utilisateur 35, parti le 2026-05-13"
+T4,TRANSACTIONS,50045,"Saisie par l'utilisateur 16, parti le 2026-05-14"
+T4,TRANSACTIONS,50046,"Saisie par l'utilisateur 5, parti le 2026-09-25"
+T4,TRANSACTIONS,50047,"Saisie par l'utilisateur 35, parti le 2026-05-13"
+T4,TRANSACTIONS,50048,"Saisie par l'utilisateur 18, parti le 2026-06-05"
+T4,TRANSACTIONS,50049,"Saisie par l'utilisateur 16, parti le 2026-05-14"
+T4,TRANSACTIONS,50050,"Saisie par l'utilisateur 8, parti le 2026-07-10"
+T4,TRANSACTIONS,50051,"Saisie par l'utilisateur 18, parti le 2026-06-05"
+T4,TRANSACTIONS,50052,"Saisie par l'utilisateur 16, parti le 2026-05-14"
+T4,TRANSACTIONS,50053,"Saisie par l'utilisateur 35, parti le 2026-05-13"
+T4,TRANSACTIONS,50054,"Saisie par l'utilisateur 16, parti le 2026-05-14"
+T4,TRANSACTIONS,50055,"Saisie par l'utilisateur 16, parti le 2026-05-14"
+T7,JOURNAL_ACCES,13304,"Connexion de l'utilisateur 16, inactif depuis le 2026-05-14"
+T7,JOURNAL_ACCES,13305,"Connexion de l'utilisateur 5, inactif depuis le 2026-09-25"
+T7,JOURNAL_ACCES,13306,"Connexion de l'utilisateur 16, inactif depuis le 2026-05-14"
+T7,JOURNAL_ACCES,13307,"Connexion de l'utilisateur 18, inactif depuis le 2026-06-05"
+T7,JOURNAL_ACCES,13308,"Connexion de l'utilisateur 35, inactif depuis le 2026-05-13"
+T7,JOURNAL_ACCES,13309,"Connexion de l'utilisateur 5, inactif depuis le 2026-09-25"
+T7,JOURNAL_ACCES,13310,"Connexion de l'utilisateur 5, inactif depuis le 2026-09-25"
+T7,JOURNAL_ACCES,13311,"Connexion de l'utilisateur 35, inactif depuis le 2026-05-13"
+T7,JOURNAL_ACCES,13312,"Connexion de l'utilisateur 5, inactif depuis le 2026-09-25"
+T7,JOURNAL_ACCES,13313,"Connexion de l'utilisateur 35, inactif depuis le 2026-05-13"
