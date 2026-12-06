@@ -1,16 +1,24 @@
 -- =====================================================================
--- Audit Analytics : tests d'audit (Oracle)
--- Chaque test est indépendant : exécute-les un par un (Ctrl + Entrée).
--- Le test T5 (montants atypiques, méthode statistique) est fait en Python.
+-- Audit Analytics : tests de contrôle (Oracle SQL)
+--
+-- Requêtes d'investigation, exécutables une par une pour examiner les
+-- exceptions de chaque test. Leur version automatisée, qui enregistre les
+-- résultats dans la table ANOMALIES, se trouve dans 03_run_audit_tests.sql.
+-- Le test T5 (méthode statistique) est réalisé en Python :
+-- python/outliers_detection.py.
+--
+-- « Cas injectés » : nombre d'anomalies volontairement introduites par
+-- generate_data.py, qui sert à mesurer le taux de détection du test.
 -- =====================================================================
 
 
 -- ---------------------------------------------------------------------
 -- T1 - Paiements en double
+-- Type : contrôle applicatif
 -- Risque : fraude ou erreur de paiement (perte financière). Niveau : ÉLEVÉ
--- Même compte, même montant, même jour. On liste les doublons au-delà
--- de la première occurrence (la plus ancienne en identifiant).
--- Résultat attendu : 40 lignes
+-- Règle : même compte, même montant, même jour. Seules les occurrences
+-- au-delà de la première sont signalées.
+-- Cas injectés : 40
 -- ---------------------------------------------------------------------
 SELECT id_transaction, id_compte, montant, date_heure, cree_par
 FROM (
@@ -25,9 +33,10 @@ ORDER BY date_heure;
 
 -- ---------------------------------------------------------------------
 -- T2 - Transactions hors horaires ou le week-end
+-- Type : contrôle applicatif
 -- Risque : opération non autorisée, absence de supervision. Niveau : MOYEN
--- Horaires normaux : du lundi au vendredi, de 08:00 à 17:59.
--- Résultat attendu : 60 lignes
+-- Règle : horaires normaux du lundi au vendredi, de 08:00 à 17:59.
+-- Cas injectés : 60
 -- ---------------------------------------------------------------------
 SELECT id_transaction, montant, date_heure,
        TO_CHAR(date_heure, 'DY', 'NLS_DATE_LANGUAGE=FRENCH') AS jour,
@@ -40,8 +49,9 @@ ORDER BY date_heure;
 
 -- ---------------------------------------------------------------------
 -- T3 - Séparation des tâches : créateur = validateur
--- Risque : une même personne peut initier et approuver un paiement. Niveau : ÉLEVÉ
--- Résultat attendu : 25 lignes
+-- Type : ITGC, gestion des accès (ISO 27001:2022, A.5.3)
+-- Risque : une même personne initie et approuve un paiement. Niveau : ÉLEVÉ
+-- Cas injectés : 25
 -- ---------------------------------------------------------------------
 SELECT t.id_transaction, t.montant, t.date_heure,
        u.id_utilisateur, u.nom, u.role
@@ -53,8 +63,9 @@ ORDER BY t.montant DESC;
 
 -- ---------------------------------------------------------------------
 -- T4 - Transactions saisies après le départ de l'employé
--- Risque : compte non désactivé à temps, usurpation d'identité. Niveau : ÉLEVÉ
--- Résultat attendu : 15 lignes
+-- Type : ITGC, gestion des accès (ISO 27001:2022, A.5.18)
+-- Risque : droits non révoqués à temps, usurpation d'identité. Niveau : ÉLEVÉ
+-- Cas injectés : 15
 -- ---------------------------------------------------------------------
 SELECT t.id_transaction, t.montant, t.date_heure,
        u.id_utilisateur, u.nom, u.date_depart,
@@ -68,8 +79,10 @@ ORDER BY jours_apres_depart DESC;
 
 -- ---------------------------------------------------------------------
 -- T6 - Montants juste sous le seuil d'approbation (50 000 MAD)
--- Risque : fractionnement pour contourner le contrôle. Niveau : MOYEN
--- Résultat attendu : 35 lignes
+-- Type : contrôle applicatif
+-- Risque : fractionnement pour contourner le circuit d'approbation. Niveau : MOYEN
+-- Règle : montants compris entre 49 000 et 49 999,99 MAD.
+-- Cas injectés : 35
 -- ---------------------------------------------------------------------
 SELECT id_transaction, id_compte, montant, date_heure, cree_par
 FROM transactions
@@ -79,8 +92,9 @@ ORDER BY montant DESC;
 
 -- ---------------------------------------------------------------------
 -- T7 - Connexion d'un compte désactivé
--- Risque : accès non révoqué après le départ. Niveau : ÉLEVÉ
--- Résultat attendu : 10 lignes
+-- Type : ITGC, gestion des accès (ISO 27001:2022, A.5.18)
+-- Risque : accès maintenu après le départ de l'employé. Niveau : ÉLEVÉ
+-- Cas injectés : 10
 -- ---------------------------------------------------------------------
 SELECT j.id_log, j.date_heure, j.adresse_ip,
        u.id_utilisateur, u.nom, u.statut, u.date_depart
@@ -92,7 +106,7 @@ ORDER BY j.date_heure;
 
 
 -- ---------------------------------------------------------------------
--- Synthèse : nombre de cas détectés par test (une seule requête)
+-- Synthèse : nombre d'exceptions par test
 -- ---------------------------------------------------------------------
 SELECT 'T1' AS test, COUNT(*) AS nb_detectes FROM (
     SELECT ROW_NUMBER() OVER (PARTITION BY id_compte, montant, TRUNC(date_heure)
