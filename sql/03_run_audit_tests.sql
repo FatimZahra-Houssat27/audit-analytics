@@ -1,18 +1,22 @@
 -- =====================================================================
--- Audit Analytics : automatisation des tests d'audit (PL/SQL)
--- 1. Procédure run_audit_tests : exécute T1, T2, T3, T4, T6, T7 et
---    enregistre chaque anomalie dans la table ANOMALIES.
---    Les résultats de T5 (écrits par Python) sont conservés.
--- 2. Vue v_anomalies_detail : anomalies enrichies (montant, utilisateur).
--- 3. Vue v_synthese_anomalies : nombre et montant à risque par test.
--- Exécuter tout le script avec Alt + X dans DBeaver.
+-- Audit Analytics : automatisation des tests de contrôle (PL/SQL)
+--
+-- 1. run_audit_tests : exécute T1, T2, T3, T4, T6 et T7 et enregistre
+--    chaque exception dans la table ANOMALIES. Les résultats de T5,
+--    produits par python/outliers_detection.py, sont conservés.
+-- 2. v_anomalies_detail : anomalies enrichies (montant, utilisateur,
+--    famille de risque).
+-- 3. v_synthese_anomalies : nombre d'anomalies et montant à risque par
+--    test, utilisée par le tableau de bord Power BI.
+--
+-- Exécution (SQL*Plus ou SQL Developer) : @sql/03_run_audit_tests.sql
 -- =====================================================================
 
 CREATE OR REPLACE PROCEDURE run_audit_tests AS
     v_nb    PLS_INTEGER;
     v_total PLS_INTEGER := 0;
 BEGIN
-    -- On repart de zéro pour les tests SQL (T5 est géré par Python)
+    -- Les tests SQL sont rejoués à chaque exécution ; T5 est géré par Python
     DELETE FROM anomalies WHERE code_test <> 'T5';
 
     -- T1 : paiements en double (même compte, même montant, même jour)
@@ -137,6 +141,8 @@ GROUP BY code_test, libelle_test, famille_risque, niveau_risque;
 
 
 -- Exécution et contrôle
+-- Avec un client qui ne reconnaît pas EXEC (DBeaver, par exemple) :
+-- BEGIN run_audit_tests; END;
 SET SERVEROUTPUT ON;
 EXEC run_audit_tests;
 
